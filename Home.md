@@ -1,4 +1,4 @@
-![Logo Hand in Hand](http://imgur.com/KAivNo2)
+[img]http://i.imgur.com/KAivNo2.jpg[/img]
 
 #Hand-In-Hand!
 
