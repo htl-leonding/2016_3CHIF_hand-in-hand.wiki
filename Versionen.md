@@ -14,7 +14,7 @@
 * 3-Funktionen: Linke Pfeiltaste – Leertaste – Rechte Pfeiltaste
 * RXTX-Bibliothek für die serielle Kommunikation
 * Man kann zwischen 2 Sprachen wechseln
-* * Deutsch
-* * Englisch
+  * Deutsch
+  * Englisch
 * GitHub: http://sakalandrej.github.io/hand-in-hand/
 
