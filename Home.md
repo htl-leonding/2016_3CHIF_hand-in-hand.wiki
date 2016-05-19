@@ -1,6 +1,7 @@
+![Logo Hand in Hand](http://imgur.com/KAivNo2)
+
 #Hand-In-Hand!
 
-##Wiki
 
 * About
 * Documentation/Help
