@@ -1,7 +1,7 @@
-  ![](http://i.imgur.com/KAivNo2.jpg)
+
 
 #Hand-In-Hand!
-
+![](http://i.imgur.com/KAivNo2.jpg)
 
 * About
 * Versionen
