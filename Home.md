@@ -1,4 +1,4 @@
-![](http://i.imgur.com/KAivNo2.jpg)
+  ![](http://i.imgur.com/KAivNo2.jpg)
 
 #Hand-In-Hand!
 
