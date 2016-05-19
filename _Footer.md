@@ -1,0 +1,1 @@
+![HTL Leonding Logo](https://www.google.at/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiniL6v6eXMAhVLWBoKHcCaCcYQjRwIBw&url=https%3A%2F%2Fwww.htl-leonding.at%2F&psig=AFQjCNFzgnz9wgrlR5JgKo_CdBnN38fDNQ&ust=1463736457746827)
