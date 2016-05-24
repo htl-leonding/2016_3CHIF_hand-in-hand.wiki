@@ -8,7 +8,7 @@
 
 ##Grundlagen
 
-* Hand in Hand – Derzeitige Version 3.1
+* Hand in Hand – Derzeitige [Version 3.1](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Versionen#version-31)
 * Unsere Software ermöglicht es schnell und einfach Tasten von einer herkömmlichen Tastatur auf unserem EazyKeyboard zu konfigurieren
 * 3-Funktionen: Linke Pfeiltaste – Leertaste – Rechte Pfeiltaste
 * Ein 7 zoll Display erleichtert die Handlichkeit und die Mitnahme des Gerätes.
