@@ -1,7 +1,7 @@
 Ab der Version 3.1 stellen wir ein paar Feautures zur Verfügung
 
 #PictureViewer
-Dadurch kann der Benutzer zwischen Fotos wechseln und sich die Fotos anschauen. Das Wechseln erfolgt mittels den Eingebauten Buttons.
+Dadurch kann der Benutzer einzelne Fotos anschauen und zwischen denen wechseln. Das Wechseln erfolgt mittels den Eingebauten Buttons.
 
 #VideoPlayer
 Mit Hilfe der Buttons kann man mit diesen Programm Videos abspielen und genießen.
