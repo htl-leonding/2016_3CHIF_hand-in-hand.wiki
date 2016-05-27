@@ -23,5 +23,9 @@ Den Menschen soll es durch unser Projekt viel leichter fallen zwischen Fotos ode
    <img src ="http://i.imgur.com/1X0g6uJ.png">
 </p>
 
-
+***
+* [Home](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Home)
+* [Versionen](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Versionen)
+* [Feautures](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Feautures)
+* [Code](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Code)
 
