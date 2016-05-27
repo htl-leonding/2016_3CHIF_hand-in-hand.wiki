@@ -8,7 +8,7 @@ Unser ganzes Projekt wird in Java Entwickelt, dabei handelt es sich um ein Maven
 
 #Klassen
 ##PortListener
-Diese Klasse stellt die Verbindung auf zwischen dem Arduino und dem PC. Ist auch dafür da um die Eingabe der Benutzer, mit dem Buttons, zu bearbeiten und an die Controller Klasse weiter zu geben.
+Diese Klasse stellt die Verbindung zwischen dem Arduino und dem PC auf. Ist auch dafür da um die Eingabe der Benutzer, mit dem Buttons, zu bearbeiten und an die Controller Klasse weiter zu geben.
 
 Verbindungsaufbau:
 <p allign="center">
@@ -21,7 +21,7 @@ Vom Port lesen:
 </p>
 
 ##Controller
-Der Controller bearbeitet die Informationen die er von Portlistener entgegennimmt. Nichtzugewiesene Buttons werden vom Controller einer Funktion zugewiesen und in einer Liste gespeichert. Falls ein Button gedrückt wird der schon in der Liste gespeichert ist wird die jeweilige Funktion ausgeführt.
+Der Controller bearbeitet die Informationen die er von PortListener entgegennimmt. Nicht zugewiesene Buttons werden vom Controller einer Funktion zugewiesen und in einer Liste gespeichert. Falls ein Button gedrückt wird der schon in der Liste gespeichert ist wird die jeweilige Funktion ausgeführt.
 
 Tasteneingabe verarbeiten:
 <p allign="center">
@@ -43,7 +43,7 @@ In der Klasse Key wird ein Button mit der jeweiligen Funktion gespeichert und im
 
 #Bibliotheken
 ##RXTX
-Ermöglicht die serielle und parallele Kommunikation mit der JDK. RXTX wurde Anfang 1997 Entwickelt und wurde seitdem immer weiter bearbeitet. Die neuste Verion ist rxtx-2.1-7, sie wurde Anfang 2006 veröffentlicht. Mehr Informationen über diese Bibliothek finden man [hier](http://users.frii.com/jarvi/rxtx/index.html).
+Ermöglicht die serielle und parallele Kommunikation mit der JDK. RXTX wurde Anfang 1997 Entwickelt und wurde seitdem immer weiter bearbeitet. Die neuste Verion ist rxtx-2.1-7, die Anfang 2006 veröffentlicht wurde. Mehr Informationen über diese Bibliothek finden man [hier](http://users.frii.com/jarvi/rxtx/index.html).
 
 ***
 * [Home](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Home)
