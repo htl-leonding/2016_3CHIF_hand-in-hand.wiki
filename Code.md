@@ -37,7 +37,7 @@ Neue Tasten eintragen
 In der Klasse Key wird ein Button mit der jeweiligen Funktion gespeichert und im Controller in einer Liste geführt.
 
 ##Programmablauf
-<p allign="center>
+<p allign="center">
     <img src="http://i.imgur.com/FPD4HOS.png">
 </p>
 
