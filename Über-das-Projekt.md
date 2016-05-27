@@ -13,7 +13,6 @@
 * 3-Funktionen: Linke Pfeiltaste – Leertaste – Rechte Pfeiltaste
 * Ein 7 zoll Display erleichtert die Handlichkeit und die Mitnahme des Gerätes.
 * RXTX-Bibliothek ermöglicht uns über den Seriellen Port zu kommunizieren
-* GitHub: http://sakalandrej.github.io/hand-in-hand/
 
 ##Unsere Ziele
 
