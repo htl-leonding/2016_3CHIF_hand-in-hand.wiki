@@ -1,0 +1,44 @@
+##Kurzbeschreibung
+Unser ganzes Projekt wird in Java Entwickelt, dabei handelt es sich um ein Maven-Projekt.
+
+##Struktur
+<p allign="center">
+    <img src="http://i.imgur.com/TW2wX0S.png">
+</p>
+
+##Klassen
+#PortListener
+Diese Klasse stellt die Verbindung auf zwischen dem Arduino und dem PC. Ist auch dafür da um die Eingabe der Benutzer, mit dem Buttons, zu bearbeiten und an die Controller Klasse weiter zu geben.
+
+Verbindungsaufbau:
+<p allign="center">
+    <img src="http://i.imgur.com/jSB278J.png">
+</p>
+
+Vom Port lesen:
+<p allign="center">
+    <img src="http://i.imgur.com/iJcw0QZ.png">
+</p>
+
+#Controller
+Der Controller bearbeitet die Informationen die er von Portlistener entgegennimmt. Nichtzugewiesene Buttons werden vom Controller einer Funktion zugewiesen und in einer Liste gespeichert. Falls ein Button gedrückt wird der schon in der Liste gespeichert ist wird die jeweilige Funktion ausgeführt.
+
+Tasteneingabe verarbeiten:
+<p allign="center">
+    <img src="http://i.imgur.com/TrKQRvk.png">
+</p>
+
+Neue Tasten eintragen
+<p allign="center">
+    <img src="http://i.imgur.com/m02sirj.png">
+</p>
+
+#Key
+In der Klasse Key wird ein Button mit der jeweiligen Funktion gespeichert und im Controller in einer Liste geführt.
+
+##Programmablauf
+<p allign="center>
+    <img src="http://i.imgur.com/FPD4HOS.png">
+</p>
+
+##Bibliotheken
