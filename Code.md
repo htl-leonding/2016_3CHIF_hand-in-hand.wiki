@@ -42,6 +42,8 @@ In der Klasse Key wird ein Button mit der jeweiligen Funktion gespeichert und im
 </p>
 
 #Bibliotheken
+##RXTX
+Ermöglicht die serielle und parallele Kommunikation mit der JDK. RXTX wurde Anfang 1997 Entwickelt und wurde seitdem immer weiter bearbeitet. Die neuste Verion ist rxtx-2.1-7, sie wurde Anfang 2006 veröffentlicht. Mehr Informationen über diese Bibliothek finden man [hier](http://users.frii.com/jarvi/rxtx/index.html).
 
 ***
 * [Home](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Home)
