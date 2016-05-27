@@ -3,6 +3,7 @@
 * Holzbox mit Buttons und Display
 * EazyKeyboard leicht konfigurierbar
 * 3-Funktionen: Linke Pfeiltaste – Leertaste – Rechte Pfeiltaste
+* Neue [Feautures](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Feautures) für den Benutzer
 * RXTX-Bibliothek für die serielle Kommunikation
 * 7 Zoll Display mit Touch
 * Mehrere Sprachen
