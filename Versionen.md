@@ -28,3 +28,9 @@ Rohentwurf der Box und Button:
 
 ![Version 1.1](http://i.imgur.com/5S9Tcvp.png)
 
+***
+* [Home](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Home)
+* [Über das Projekt](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/%C3%9Cber-das-Projekt)
+* [Feautures](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Feautures)
+* [Code](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Code)
+
