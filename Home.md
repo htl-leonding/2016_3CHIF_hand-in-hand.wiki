@@ -10,5 +10,7 @@ Die Bedienung eines Computers ist neben Lesen, Schreiben und Rechnen längst zu 
 ***
 * [Über das Projekt](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/%C3%9Cber-das-Projekt)
 * [Versionen](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Versionen)
+* [Feautures](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Feautures)
+* [Code](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Code)
 
 
