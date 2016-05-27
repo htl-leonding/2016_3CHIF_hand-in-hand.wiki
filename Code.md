@@ -42,3 +42,9 @@ In der Klasse Key wird ein Button mit der jeweiligen Funktion gespeichert und im
 </p>
 
 #Bibliotheken
+
+***
+* [Home](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Home)
+* [Über das Projekt](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/%C3%9Cber-das-Projekt)
+* [Versionen](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Versionen)
+* [Feautures](https://github.com/htl-leonding/2016_3CHIF_hand-in-hand/wiki/Feautures)
